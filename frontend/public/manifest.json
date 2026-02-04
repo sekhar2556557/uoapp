@@ -1,0 +1,42 @@
+{
+  "name": "MaternaKARE",
+  "short_name": "MaternaKARE",
+  "description": "Healthcare urine measurement and fluid balance tracking with AI-powered image analysis",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1890ff",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["medical", "health", "productivity"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "New Measurement",
+      "short_name": "Measure",
+      "description": "Take a new urine measurement",
+      "url": "/measurement",
+      "icons": [{ "src": "/icons/measure.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "View Alerts",
+      "short_name": "Alerts",
+      "description": "Check clinical alerts",
+      "url": "/alerts",
+      "icons": [{ "src": "/icons/alert.png", "sizes": "96x96" }]
+    }
+  ]
+}
